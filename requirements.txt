@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+Pillow
+numpy
+pandas
+transformers
+albumentations
+tqdm
+torchmetrics
